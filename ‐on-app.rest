@@ -1,0 +1,3 @@
+for i=start:increment:end
+commands%
+end
